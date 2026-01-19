@@ -1,0 +1,307 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "checkout-process;validate-invalid-personal-information-during-checkout",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "Validate invalid personal information during checkout",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 974250999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 22,
+            "name": "user is on SauceDemo login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 466158100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "user logs in with valid credentials",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 173134900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "the user has added backpack and bike light items to the cart",
+            "match": {
+              "location": "step-definitions\\products.steps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 141954099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "the user navigates to the cart",
+            "match": {
+              "location": "step-definitions\\products.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 57208999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 26,
+            "name": "backpack and bike light items are present in the cart",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20509999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "the user clicks on checkout button",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45592399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "the user enters empty personal information",
+            "match": {
+              "location": "step-definitions\\personalInfo.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 314728399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "the user stays on the personal information page",
+            "match": {
+              "location": "step-definitions\\personalInfo.steps.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18939200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 327180000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 19
+          },
+          {
+            "name": "@run",
+            "line": 20
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "checkout-process;validate-tax-value-on-overview-page-during-checkout",
+        "keyword": "Scenario",
+        "line": 34,
+        "name": "Validate tax value on overview page during checkout",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 970869400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 35,
+            "name": "user is on SauceDemo login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 523471499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 36,
+            "name": "user logs in with valid credentials",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 193334499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 37,
+            "name": "the user has added backpack and bike light items to the cart",
+            "match": {
+              "location": "step-definitions\\products.steps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 112891299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 38,
+            "name": "the user navigates to the cart",
+            "match": {
+              "location": "step-definitions\\products.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58278400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "backpack and bike light items are present in the cart",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7094000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 40,
+            "name": "the user clicks on checkout button",
+            "match": {
+              "location": "step-definitions\\cart.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58927900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 41,
+            "name": "the user enters valid personal information",
+            "match": {
+              "location": "step-definitions\\personalInfo.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 370186600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 42,
+            "name": "the user is on the overview page",
+            "match": {
+              "location": "step-definitions\\checkoutPreview.steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4214700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 43,
+            "name": "validate tax value is \"5.20\" is on the overview page",
+            "match": {
+              "location": "step-definitions\\checkoutPreview.steps.ts:23"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 7378499,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7m5\u001b[27m.20\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7m3\u001b[27m.20\"\u001b[39m\n    at Proxy.<anonymous> (C:\\Users\\Kristina\\Desktop\\Napredno softversko inzenjerstvo\\node_modules\\playwright\\lib\\matchers\\expect.js:224:24)\n    at CheckoutPreviewPage.validateTaxValueIs (C:\\Users\\Kristina\\Desktop\\Napredno softversko inzenjerstvo\\pages\\checkoutPreview.page.ts:37:23)\n    at async CustomWorld.<anonymous> (C:\\Users\\Kristina\\Desktop\\Napredno softversko inzenjerstvo\\step-definitions\\checkoutPreview.steps.ts:25:4)"
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 439607800
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 31
+          },
+          {
+            "name": "@run",
+            "line": 32
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "checkout-process",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Checkout process",
+    "tags": [],
+    "uri": "features\\checkout.feature"
+  }
+]
